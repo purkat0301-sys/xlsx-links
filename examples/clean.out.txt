@@ -1,0 +1,2 @@
+examples/clean.xlsx: 1 link(s)
+  hyperlink: Sheet1!B1 (xl/worksheets/sheet1.xml:A1)

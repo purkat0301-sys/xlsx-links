@@ -1,0 +1,26 @@
+{
+  "shots": [
+    {
+      "output": "docs/scan.svg",
+      "command": [
+        "xlsx-links",
+        "examples/quarterly-report.xlsx"
+      ],
+      "expect_exit": 0,
+      "cols": 120,
+      "title": "xlsx-links examples/quarterly-report.xlsx"
+    },
+    {
+      "output": "docs/fail-on.svg",
+      "command": [
+        "xlsx-links",
+        "examples/quarterly-report.xlsx",
+        "--fail-on",
+        "external,file,http"
+      ],
+      "expect_exit": 1,
+      "cols": 120,
+      "title": "xlsx-links examples/quarterly-report.xlsx --fail-on external,file,http"
+    }
+  ]
+}
