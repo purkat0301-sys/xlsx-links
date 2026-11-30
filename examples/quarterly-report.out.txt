@@ -1,0 +1,8 @@
+examples/quarterly-report.xlsx: 7 link(s)
+  external-workbook: externalLinks/externalLink1.xml (workbook.xml:rId2)
+  defined-name: [budget.xlsx]Data!$A$1 (ExtBudget)
+  hyperlink: https://example.com/report (xl/worksheets/sheet1.xml:A1)
+  hyperlink: file:///C:/Users/dana/notes.txt (xl/worksheets/sheet1.xml:A2)
+  hyperlink: Sheet1!B1 (xl/worksheets/sheet1.xml:A3)
+  external-workbook: file:///C:/Users/dana/Reports/budget.xlsx (xl/externalLinks/externalLink1.xml)
+  connection: C:\\Users\\dana\\sales.mdb (SalesQuery)
